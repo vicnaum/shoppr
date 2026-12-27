@@ -1,6 +1,6 @@
-# shoppr
+# shoppr - Online shopping data for AI agents
 
-Shopping data for AI agents — a CLI that fetches **product details, prices, reviews, seller offers, and search/category listings** from online stores by scraping their own JSON/HTML (no official API). **Allegro**, **Amazon (amazon.pl)**, and **Ceneo (ceneo.pl)** are implemented; the architecture is multi-store (more stores are pluggable providers). The store auto-detects from the URL. Ships a Claude/Cursor/Codex skill.
+A CLI that fetches **product details, prices, reviews, seller offers, and search/category listings** from online stores by scraping their own JSON/HTML (no official API). **Allegro**, **Amazon (amazon.pl)**, and **Ceneo (ceneo.pl)** are implemented; the architecture is multi-store (more stores are pluggable providers). The store auto-detects from the URL. Ships a Claude/Cursor/Codex skill.
 
 Built in the shape of [`reddx`](https://github.com/vicnaum/reddx) / `twx`: global `-p/--print`, per-command `-f/-o`, smart input parsing, and `json`/`md` formatters.
 
